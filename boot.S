@@ -1,3 +1,5 @@
+; SPDX-License-Identifier: MIT
+; Copyright (c) 2026 k!M/pizslacker
 .section ".text.boot"
 .global _start
 

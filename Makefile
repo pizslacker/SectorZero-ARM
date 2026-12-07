@@ -1,4 +1,5 @@
-# Toolchain definition
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 k!M/pizslacker
 CROSS_COMPILE ?= aarch64-linux-gnu-
 CC      = $(CROSS_COMPILE)gcc
 LD      = $(CROSS_COMPILE)ld
